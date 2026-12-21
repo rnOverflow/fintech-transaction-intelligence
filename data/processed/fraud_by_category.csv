@@ -1,0 +1,21 @@
+merchant_category,transactions,fraud_count,fraud_rate_pct
+Jewellery & Luxury,3122,341,10.9225
+Electronics & Appliances,1742,27,1.5499
+E-commerce - Electronics,3960,40,1.0101
+Travel & Airlines,3481,31,0.8905
+Financial Services,2861,12,0.4194
+Hotels & Lodging,4171,15,0.3596
+Insurance,3489,4,0.1146
+Home Services,3777,4,0.1059
+Fuel & Automotive,3190,2,0.0627
+E-commerce - General,3231,2,0.0619
+Education,1836,1,0.0545
+Grocery & Supermarket,3694,1,0.0271
+E-commerce - Fashion,1960,0,0.0
+Gaming,2918,0,0.0
+Entertainment & Streaming,3585,0,0.0
+Food Delivery,2435,0,0.0
+Pharmacy & Health,3368,0,0.0
+Restaurants & Dining,3003,0,0.0
+Ride Hailing,2696,0,0.0
+Utilities & Bill Pay,1481,0,0.0

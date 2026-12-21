@@ -1,0 +1,17 @@
+DATA QUALITY REPORT
+============================================================
+Rows processed: 1,000,000
+
+[OK   ] duplicate_transaction_ids                count=0  duplicate transaction_id values
+[OK   ] missing_customer_id                      count=0  null customer_id
+[OK   ] missing_merchant_id                      count=0  null merchant_id
+[OK   ] invalid_customer_fk                      count=0  customer_id not in dim_customer
+[OK   ] invalid_merchant_fk                      count=0  merchant_id not in dim_merchant
+[OK   ] negative_or_zero_amount                  count=0  amount <= 0
+[OK   ] invalid_payment_method                   count=0  null payment_method_id
+[OK   ] invalid_transaction_status               count=0  status outside allowed set
+[OK   ] invalid_timestamps                       count=0  unparsable transaction_timestamp
+[OK   ] impossible_customer_age                  count=0  customer_age outside [15, 100]
+[OK   ] invalid_transaction_hour                 count=0  transaction_hour outside [0, 23]
+
+Overall data quality score: 100.0%

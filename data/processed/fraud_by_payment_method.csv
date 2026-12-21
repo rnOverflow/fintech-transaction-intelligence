@@ -1,0 +1,6 @@
+payment_method,transactions,fraud_count,fraud_rate_pct
+Credit Card,9660,213,2.205
+Debit Card,10640,84,0.7895
+Wallet,5755,45,0.7819
+UPI,30987,127,0.4098
+Net Banking,2958,11,0.3719

@@ -1,0 +1,6 @@
+,amount,customer_age,is_fraud,is_success,transaction_hour
+amount,1.0,-0.009,0.155,-0.033,0.004
+customer_age,-0.009,1.0,0.002,-0.002,0.003
+is_fraud,0.155,0.002,1.0,-0.164,-0.043
+is_success,-0.033,-0.002,-0.164,1.0,0.008
+transaction_hour,0.004,0.003,-0.043,0.008,1.0

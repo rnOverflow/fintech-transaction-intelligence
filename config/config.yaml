@@ -1,0 +1,26 @@
+seed: 42
+
+data:
+  num_customers: 100000
+  num_merchants: 10000
+  num_transactions: 1000000
+  start_date: "2023-01-01"
+  end_date: "2024-12-31"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+database:
+  driver: "${DB_DRIVER:-postgresql}"   # postgresql | sqlite
+  host: "${DB_HOST:-localhost}"
+  port: "${DB_PORT:-5432}"
+  name: "${DB_NAME:-fintech_analytics}"
+  user: "${DB_USER:-fintech_user}"
+  password: "${DB_PASSWORD:-changeme}"
+  sqlite_path: "data/processed/fintech_analytics.db"
+
+etl:
+  chunksize: 50000
+
+logging:
+  level: "INFO"
+  log_dir: "logs"

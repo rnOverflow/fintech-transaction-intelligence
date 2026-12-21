@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.claude/
+.DS_Store
+logs/
+# Regenerate with `make generate` (raw data is 120 MB+)
+data/raw/
+data/processed/*.db
